@@ -129,7 +129,7 @@ window.PORTFOLIO = {
         "github": "https://github.com/GreenSnail-kau"
       },
       "demoVideo": {
-        "youtubeId": "Kr0dT2_YbVw",
+        "src": "assets/kkujun-demo.mp4",
         "title": "꾸준 시연 영상"
       },
       "summary": "경계선 지능인이 일상 대화와 문장 요약을 연습하는 Android 앱입니다. 상황극과 챗봇 화면을 구현하고 Retrofit으로 서버 API를 연결했습니다. 채팅 입력창이 키보드에 가리는 문제를 해결했으며, 팀은 산학 프로젝트에서 1위를 수상했습니다.",
